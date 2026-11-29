@@ -9,4 +9,4 @@ Estudiante de Ingeniería en Sistemas apasionado por el desarrollo de apps y la 
 - **[Pagina Ballet](https://github.com/Yashsei/PaginaBalletFrontEnd)**: Pagina Web de Ballet en php con Admin Panel(repositorio adaptado solo al frontend para el suport en github pages)
 
 ## 📫 Contacto
-[LinkedIn](https://www.linkedin.com/in/rodrigo-arturo-gonzález-manrique-500637295/) · rodrigoart04@gmail.com(mailto:rodrigoart04@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/rodrigo-arturo-gonzález-manrique-500637295/) · [rodrigoart04@gmail.com](mailto:rodrigoart04@gmail.com)
