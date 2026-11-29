@@ -1,4 +1,4 @@
-# Hola, soy [Rodrigo Gonzalez]
+# Hola, soy Rodrigo Gonzalez 🤓​
 Estudiante de Ingeniería en Sistemas apasionado por el desarrollo de apps y la ciencia de datos.
 
 ## 🛠️ Tecnologías
